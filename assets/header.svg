@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="152" viewBox="0 0 1200 152" role="img" aria-label="0xasuma">
+  <rect width="1200" height="152" fill="#0b0b0c"/>
+
+  <text x="0" y="86"
+        font-family="Inter, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="74" font-weight="700" letter-spacing="-2.2" fill="#f7f7f8">0xasuma</text>
+
+  <text x="2" y="116"
+        font-family="Inter, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="15" letter-spacing="0.2" fill="#b9b9c0">security research</text>
+
+  <rect x="0" y="136" width="72" height="6" fill="#ff6b35"/>
+</svg>

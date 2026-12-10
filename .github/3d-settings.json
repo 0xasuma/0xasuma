@@ -1,0 +1,78 @@
+[
+  {
+    "type": "season",
+    "fileName": "season-dark.svg",
+    "backgroundColor": "#0b0b0c",
+    "foregroundColor": "#f5f5f6",
+    "strongColor": "#ffffff",
+    "weakColor": "#7a7a83",
+    "radarColor": "#ff6b35",
+    "growingAnimation": true,
+    "contribColors1": [
+      "#24323d",
+      "#3a7fa1",
+      "#4aa8cd",
+      "#6fc9e4",
+      "#b7ecf7"
+    ],
+    "contribColors2": [
+      "#332c1c",
+      "#96731a",
+      "#cfa321",
+      "#f2c93c",
+      "#ffe98a"
+    ],
+    "contribColors3": [
+      "#3a2216",
+      "#8a4420",
+      "#c05d22",
+      "#ea7830",
+      "#ff6b35"
+    ],
+    "contribColors4": [
+      "#2f1e33",
+      "#6b3a74",
+      "#9a4f92",
+      "#c86cb0",
+      "#f0a3cd"
+    ]
+  },
+  {
+    "type": "season",
+    "fileName": "season-light.svg",
+    "backgroundColor": "#fafafa",
+    "foregroundColor": "#111114",
+    "strongColor": "#0b0b0c",
+    "weakColor": "#8a8a93",
+    "radarColor": "#e2521c",
+    "growingAnimation": true,
+    "contribColors1": [
+      "#e3ecf2",
+      "#b7d9e8",
+      "#7cbcd6",
+      "#4a9cbd",
+      "#1f6f92"
+    ],
+    "contribColors2": [
+      "#f4eedb",
+      "#e9d489",
+      "#d9b73f",
+      "#b8912a",
+      "#8a6a12"
+    ],
+    "contribColors3": [
+      "#fbe4d6",
+      "#f6bd9b",
+      "#ee9163",
+      "#e0642c",
+      "#b8431a"
+    ],
+    "contribColors4": [
+      "#f6e4f0",
+      "#e9bcd9",
+      "#d489b6",
+      "#b25c92",
+      "#8a3d6f"
+    ]
+  }
+]
